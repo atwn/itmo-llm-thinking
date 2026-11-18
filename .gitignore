@@ -1,0 +1,35 @@
+# Local Python environments
+env/
+.venv/
+venv/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and tool state
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+
+# Downloaded models and experiment artifacts
+.cache/
+wandb/
+runs/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*~
