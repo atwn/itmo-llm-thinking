@@ -33,3 +33,6 @@ runs/
 Thumbs.db
 *.swp
 *~
+
+# lecture slides and site copies
+materials/
